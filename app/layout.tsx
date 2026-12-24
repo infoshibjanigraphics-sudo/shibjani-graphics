@@ -11,26 +11,62 @@ const poppins = Poppins({
 })
 
 export const metadata: Metadata = {
-  title: 'Shibjani Graphics | Graphic Design & Web Development Agency',
+  title: {
+    default: 'Shibjani Graphics | Creative Design & Digital Studio',
+    template: '%s | Shibjani Graphics',
+  },
   description:
-    'Creative Design. Smart Websites. Digital Growth. Shibjani Graphics helps businesses, startups and creators with graphic design, websites, UI/UX, video and digital marketing.',
+    'Shibjani Graphics helps businesses, startups and creators with graphic design, branding, responsive websites, UI/UX design, video editing and digital content.',
   applicationName: 'Shibjani Graphics',
-  keywords: ['graphic design', 'branding', 'web development', 'UI UX design', 'video editing', 'digital marketing', 'India'],
+  keywords: [
+    'Shibjani Graphics',
+    'graphic design',
+    'logo design',
+    'brand identity',
+    'web development',
+    'UI UX design',
+    'video editing',
+    'social media design',
+    'digital creative studio',
+    'India',
+  ],
+  category: 'design',
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+      'max-video-preview': -1,
+    },
+  },
+  icons: {
+    icon: '/icon.svg',
+    shortcut: '/icon-light-32x32.png',
+    apple: '/apple-icon.png',
+  },
   openGraph: {
     title: 'Shibjani Graphics | Creative Design & Digital Studio',
-    description: 'Creative design, smart websites and digital growth for businesses and creators.',
+    description: 'Creative design, smart websites and digital solutions for businesses and creators.',
+    siteName: 'Shibjani Graphics',
     type: 'website',
+    images: [{ url: '/images/hero-main-01.jpg', width: 1600, height: 900, alt: 'Shibjani Graphics creative studio' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Shibjani Graphics',
-    description: 'Creative design, smart websites and digital growth.',
+    description: 'Creative design, smart websites and digital solutions.',
+    images: ['/images/hero-main-01.jpg'],
   },
 }
 
 export const viewport: Viewport = {
   colorScheme: 'dark',
   themeColor: '#0b0a10',
+  width: 'device-width',
+  initialScale: 1,
 }
 
 export default function RootLayout({
