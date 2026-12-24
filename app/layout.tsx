@@ -1,3 +1,4 @@
+import { siteAsset } from '@/lib/site-path'
 import { Analytics } from '@vercel/analytics/next'
 import type { Metadata, Viewport } from 'next'
 import { Inter, Poppins } from 'next/font/google'
@@ -43,22 +44,22 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: '/icon.svg',
-    shortcut: '/icon-light-32x32.png',
-    apple: '/apple-icon.png',
+    icon: siteAsset('/icon.svg'),
+    shortcut: siteAsset('/icon-light-32x32.png'),
+    apple: siteAsset('/apple-icon.png'),
   },
   openGraph: {
     title: 'Shibjani Graphics | Creative Design & Digital Studio',
     description: 'Creative design, smart websites and digital solutions for businesses and creators.',
     siteName: 'Shibjani Graphics',
     type: 'website',
-    images: [{ url: '/images/hero-main-01.jpg', width: 1600, height: 900, alt: 'Shibjani Graphics creative studio' }],
+    images: [{ url: siteAsset('/images/hero-main-01.jpg'), width: 1600, height: 900, alt: 'Shibjani Graphics creative studio' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Shibjani Graphics',
     description: 'Creative design, smart websites and digital solutions.',
-    images: ['/images/hero-main-01.jpg'],
+    images: [siteAsset('/images/hero-main-01.jpg')],
   },
 }
 
