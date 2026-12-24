@@ -39,9 +39,9 @@ export function Portfolio() {
                 <Link
                   href="#contact"
                   className="inline-flex items-center gap-2 pt-1 font-heading text-sm font-semibold text-accent"
-                  aria-label={`View project ${p.title}`}
+                  aria-label={`Discuss a similar project to ${p.title}`}
                 >
-                  View Project
+                  Discuss a Similar Project
                   <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                 </Link>
               </div>
@@ -49,7 +49,7 @@ export function Portfolio() {
           ))}
         </div>
         <div className="flex justify-center">
-          <OutlineButton href="#contact">Explore Full Portfolio</OutlineButton>
+          <OutlineButton href="#contact">Discuss Your Project</OutlineButton>
         </div>
       </div>
     </section>
