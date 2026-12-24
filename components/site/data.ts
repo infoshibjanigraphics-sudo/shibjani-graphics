@@ -1,3 +1,4 @@
+import { siteAsset } from '@/lib/site-path'
 import {
   CodeXml,
   Film,
@@ -22,37 +23,37 @@ export const services = [
     icon: Palette,
     title: 'Graphic Design & Branding',
     description: 'Logos, brand identity, social media creatives, posters, banners, brochures and full stationery systems.',
-    image: '/images/card-svc-graphic-01.jpg',
+    image: siteAsset('/images/card-svc-graphic-01.jpg',
   },
   {
     icon: CodeXml,
     title: 'Web Development',
     description: 'Business, portfolio, landing and e-commerce websites — responsive, fast and built for real business goals.',
-    image: '/images/card-svc-web-01.jpg',
+    image: siteAsset('/images/card-svc-web-01.jpg',
   },
   {
     icon: LayoutPanelLeft,
     title: 'UI/UX Design',
     description: 'Website and app interfaces, wireframes, user flows, prototypes and reusable Figma design systems.',
-    image: '/images/card-svc-uiux-01.jpg',
+    image: siteAsset('/images/card-svc-uiux-01.jpg',
   },
   {
     icon: Film,
     title: 'Video Editing',
     description: 'Reels, Shorts, YouTube videos, promos, event highlights, logo animations and clean motion graphics.',
-    image: '/images/card-svc-video-01.jpg',
+    image: siteAsset('/images/card-svc-video-01.jpg',
   },
   {
     icon: Megaphone,
     title: 'Digital Marketing',
     description: 'Social media content, monthly calendars, campaign creatives and consistent brand presence online.',
-    image: '/images/card-svc-marketing-01.jpg',
+    image: siteAsset('/images/card-svc-marketing-01.jpg',
   },
   {
     icon: WandSparkles,
     title: 'Other Creative Services',
     description: 'Pitch decks, presentations, resumes, invitations, certificates, catalogs and AI-assisted creative assets.',
-    image: '/images/card-svc-other-01.jpg',
+    image: siteAsset('/images/card-svc-other-01.jpg',
   },
 ]
 
@@ -95,39 +96,39 @@ export const projects = [
     title: 'Aureliq — Brand Identity Concept',
     description:
       'A minimal, premium identity concept for a modern lifestyle brand, built around a geometric monogram and a calm violet palette.',
-    image: '/images/work-brand-01.jpg',
+    image: siteAsset('/images/work-brand-01.jpg',
   },
   {
     category: 'Web Development',
     title: 'Nova Consulting — Website Concept',
     description:
       'A responsive multi-section business website concept with clear service hierarchy and a strong consultation call to action.',
-    image: '/images/work-web-01.jpg',
+    image: siteAsset('/images/work-web-01.jpg',
   },
   {
     category: 'UI/UX Design',
     title: 'Flux — Mobile App UI Concept',
     description:
       'An app interface concept exploring user flows, wireframes and a consistent component library for a finance tool.',
-    image: '/images/work-uiux-01.jpg',
+    image: siteAsset('/images/work-uiux-01.jpg',
   },
   {
     category: 'Video Editing',
     title: 'Pulse — Social Reel Edit Concept',
     description: 'A fast-paced short-form reel concept with punchy titles, beat-synced cuts and animated captions.',
-    image: '/images/work-video-01.jpg',
+    image: siteAsset('/images/work-video-01.jpg',
   },
   {
     category: 'Digital Marketing',
     title: 'Orbit — Social Campaign Concept',
     description: 'A monthly social media content concept with a consistent grid, campaign creatives and a content calendar.',
-    image: '/images/work-social-01.jpg',
+    image: siteAsset('/images/work-social-01.jpg',
   },
   {
     category: 'Graphic Design',
     title: 'Verdant — Packaging Concept',
     description: 'A product packaging and poster concept exploring typography, print layout and shelf presence.',
-    image: '/images/work-packaging-01.jpg',
+    image: siteAsset('/images/work-packaging-01.jpg',
   },
 ]
 
@@ -208,21 +209,21 @@ export const highlights = [
   {
     title: 'Concept Branding Projects',
     description: 'Identity and logo concept explorations created to demonstrate style direction and process.',
-    image: '/images/card-hl-brand-01.jpg',
+    image: siteAsset('/images/card-hl-brand-01.jpg',
   },
   {
     title: 'Responsive Page Builds',
     description: 'Multi-section layouts designed and coded to adapt cleanly across screen sizes.',
-    image: '/images/card-hl-web-01.jpg',
+    image: siteAsset('/images/card-hl-web-01.jpg',
   },
   {
     title: 'Short-Form Video Concepts',
     description: 'Reel and Short concepts showing pacing, captions and motion-led editing.',
-    image: '/images/card-hl-video-01.jpg',
+    image: siteAsset('/images/card-hl-video-01.jpg',
   },
   {
     title: 'Content Calendar Concepts',
     description: 'Sample monthly content plans showing how a consistent brand presence could be structured.',
-    image: '/images/card-hl-calendar-01.jpg',
+    image: siteAsset('/images/card-hl-calendar-01.jpg',
   },
 ]
