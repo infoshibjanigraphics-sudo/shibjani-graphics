@@ -52,8 +52,8 @@ export function Hero() {
           className="animate-fade-up flex flex-col items-center gap-4 pt-4 sm:flex-row"
           style={{ animationDelay: '0.4s' }}
         >
-          <PrimaryButton href="#services">Explore Our Services</PrimaryButton>
-          <OutlineButton href="#portfolio">View Our Work</OutlineButton>
+          <PrimaryButton href="/services">Explore Our Services</PrimaryButton>
+          <OutlineButton href="/portfolio">View Our Work</OutlineButton>
         </div>
 
         <ul
