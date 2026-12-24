@@ -51,7 +51,7 @@ export function Pricing() {
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <PrimaryButton href="#contact" arrow={false}>
-              See Full Pricing
+              Discuss a Package
             </PrimaryButton>
             <OutlineButton href="#contact">Request a Custom Quote</OutlineButton>
           </div>
