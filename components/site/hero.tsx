@@ -1,3 +1,4 @@
+import { siteAsset } from '@/lib/site-path'
 import Image from 'next/image'
 import { CodeXml, Film, LayoutPanelLeft, Palette } from 'lucide-react'
 import { HeroScene } from './hero-scene'
@@ -14,7 +15,7 @@ export function Hero() {
   return (
     <section id="home" className="relative isolate flex min-h-svh items-center overflow-hidden pt-18">
       <Image
-        src="/images/hero-main-01.jpg"
+        src={siteAsset('/images/hero-main-01.jpg')}
         alt=""
         fill
         priority
