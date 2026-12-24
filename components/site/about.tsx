@@ -1,3 +1,4 @@
+import { siteAsset } from '@/lib/site-path'
 import Image from 'next/image'
 import { Check } from 'lucide-react'
 import { Badge, OutlineButton, PrimaryButton } from './shared'
@@ -15,7 +16,7 @@ export function About() {
       <div className="mx-auto grid max-w-6xl items-center gap-14 px-4 lg:grid-cols-2 lg:gap-16">
         <div className="relative pb-8">
           <div className="relative aspect-[7/6] overflow-hidden rounded-lg border border-border">
-            <Image src="/images/intro-studio-01.jpg" alt="Creative studio workspace with a laptop and ambient lighting" fill sizes="(min-width: 1024px) 540px, 100vw" className="object-cover" />
+            <Image src={siteAsset('/images/intro-studio-01.jpg')} alt="Creative studio workspace with a laptop and ambient lighting" fill sizes="(min-width: 1024px) 540px, 100vw" className="object-cover" />
           </div>
           <div className="absolute bottom-0 left-4 flex flex-col gap-1 rounded-lg border border-border bg-card/95 px-5 py-4 backdrop-blur">
             <span className="font-heading text-lg font-bold text-accent">Ideas Into Impact.</span>
