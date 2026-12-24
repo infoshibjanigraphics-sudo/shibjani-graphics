@@ -1,6 +1,6 @@
 /** Public business details. Add the remaining details when they are ready. */
 export const siteContact = {
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() ?? '',
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || 'info.shibjanigraphics@gmail.com',
   whatsapp: (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? '917735332437').replace(/\D/g, ''),
   location: process.env.NEXT_PUBLIC_BUSINESS_LOCATION?.trim() ?? '',
   website: process.env.NEXT_PUBLIC_SITE_URL?.trim() ?? '',
