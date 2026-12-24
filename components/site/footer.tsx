@@ -25,7 +25,7 @@ const contacts = [
   ...(siteContact.email ? [{ icon: Mail, label: siteContact.email, href: `mailto:${siteContact.email}` }] : []),
   ...(siteContact.whatsapp ? [{ icon: WhatsAppIcon, label: `+${siteContact.whatsapp}`, href: `https://wa.me/${siteContact.whatsapp}` }] : []),
   ...(siteContact.location ? [{ icon: MapPin, label: siteContact.location, href: '' }] : []),
-  ...(siteContact.website ? [{ icon: Globe, label: siteContact.website.replace(/^https?:\\/\\//, ''), href: siteContact.website }] : []),
+  ...(siteContact.website ? [{ icon: Globe, label: siteContact.website.replace('https://', '').replace('http://', ''), href: siteContact.website }] : []),
 ]
 
 function ColumnTitle({ children }: { children: React.ReactNode }) {
