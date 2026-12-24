@@ -3,7 +3,7 @@ import { Globe, Mail, MapPin } from 'lucide-react'
 import { Logo } from './shared'
 import { services } from './data'
 import { siteContact } from '@/lib/site-config'
-import { FacebookIcon, InstagramIcon, LinkedinIcon, WhatsAppIcon, YoutubeIcon } from './brand-icons'
+import { FacebookIcon, InstagramIcon, LinkedinIcon, WhatsAppIcon } from './brand-icons'
 
 const quickLinks = [
   { label: 'Home', href: '#home' },
@@ -20,14 +20,13 @@ const socials = [
   { label: 'Instagram', icon: InstagramIcon, href: siteContact.instagram },
   { label: 'Facebook', icon: FacebookIcon, href: siteContact.facebook },
   { label: 'LinkedIn', icon: LinkedinIcon, href: siteContact.linkedin },
-  { label: 'YouTube', icon: YoutubeIcon, href: siteContact.youtube },
 ]
 
 const contacts = [
   ...(siteContact.email ? [{ icon: Mail, label: siteContact.email, href: `mailto:${siteContact.email}` }] : []),
   ...(siteContact.whatsapp ? [{ icon: WhatsAppIcon, label: `+${siteContact.whatsapp}`, href: `https://wa.me/${siteContact.whatsapp}` }] : []),
   ...(siteContact.location ? [{ icon: MapPin, label: siteContact.location, href: '' }] : []),
-  ...(siteContact.website ? [{ icon: Globe, label: siteContact.website.replace(/^https?:\/\//, ''), href: siteContact.website }] : []),
+  ...(siteContact.website ? [{ icon: Globe, label: siteContact.website.replace(/^https?:\\/\\//, ''), href: siteContact.website }] : []),
 ]
 
 function ColumnTitle({ children }: { children: React.ReactNode }) {
@@ -45,7 +44,7 @@ export function Footer() {
             <p className="text-[0.95rem] leading-relaxed text-foreground/75">
               Creative design, smart websites, and digital solutions for your business.
             </p>
-            {socials.length > 0 && <ul className="flex gap-3">
+            <ul className="flex gap-3" aria-label="Social media">
               {socials.map((s) => (
                 <li key={s.label}>
                   {s.href ? (
@@ -70,7 +69,7 @@ export function Footer() {
                   )}
                 </li>
               ))}
-            </ul>}
+            </ul>
           </div>
 
           <nav aria-label="Quick links" className="flex flex-col gap-6">
