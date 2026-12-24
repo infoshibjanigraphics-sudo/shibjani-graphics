@@ -6,14 +6,13 @@ import { siteContact } from '@/lib/site-config'
 import { FacebookIcon, InstagramIcon, LinkedinIcon, WhatsAppIcon } from './brand-icons'
 
 const quickLinks = [
-  { label: 'Home', href: '#home' },
-  { label: 'About', href: '#about' },
-  { label: 'Services', href: '#services' },
-  { label: 'Portfolio', href: '#portfolio' },
-  { label: 'Our Process', href: '#process' },
-  { label: 'Pricing', href: '#pricing' },
-  { label: 'Contact', href: '#contact' },
-  { label: 'Highlights', href: '#highlights' },
+  { label: 'Home', href: '/' },
+  { label: 'About', href: '/about' },
+  { label: 'Services', href: '/services' },
+  { label: 'Portfolio', href: '/portfolio' },
+  { label: 'Courses', href: '/courses' },
+  { label: 'Pricing', href: '/pricing' },
+  { label: 'Contact', href: '/contact' },
 ]
 
 const socials = [
@@ -48,22 +47,11 @@ export function Footer() {
               {socials.map((s) => (
                 <li key={s.label}>
                   {s.href ? (
-                    <a
-                      href={s.href}
-                      target="_blank"
-                      rel="noreferrer"
-                      aria-label={s.label}
-                      title={s.label}
-                      className="flex size-9 items-center justify-center rounded-md border border-primary/40 text-foreground/80 transition-colors hover:bg-primary hover:text-primary-foreground"
-                    >
+                    <a href={s.href} target="_blank" rel="noreferrer" aria-label={s.label} title={s.label} className="flex size-9 items-center justify-center rounded-md border border-primary/40 text-foreground/80 transition-colors hover:bg-primary hover:text-primary-foreground">
                       <s.icon className="size-4" />
                     </a>
                   ) : (
-                    <span
-                      aria-label={`${s.label} link coming soon`}
-                      title={`${s.label} link will be added later`}
-                      className="flex size-9 cursor-default items-center justify-center rounded-md border border-primary/40 text-foreground/80"
-                    >
+                    <span aria-label={`${s.label} link coming soon`} title={`${s.label} link will be added later`} className="flex size-9 cursor-default items-center justify-center rounded-md border border-primary/40 text-foreground/80">
                       <s.icon className="size-4" />
                     </span>
                   )}
@@ -71,33 +59,22 @@ export function Footer() {
               ))}
             </ul>
           </div>
-
           <nav aria-label="Quick links" className="flex flex-col gap-6">
             <ColumnTitle>Quick Links</ColumnTitle>
             <ul className="flex flex-col gap-3.5">
               {quickLinks.map((l) => (
-                <li key={l.label}>
-                  <Link href={l.href} className="text-[0.95rem] text-foreground/75 transition-colors hover:text-accent">
-                    {l.label}
-                  </Link>
-                </li>
+                <li key={l.label}><Link href={l.href} className="text-[0.95rem] text-foreground/75 transition-colors hover:text-accent">{l.label}</Link></li>
               ))}
             </ul>
           </nav>
-
           <nav aria-label="Services" className="flex flex-col gap-6">
             <ColumnTitle>Services</ColumnTitle>
             <ul className="flex flex-col gap-3.5">
               {services.map((s) => (
-                <li key={s.title}>
-                  <Link href="#services" className="text-[0.95rem] text-foreground/75 transition-colors hover:text-accent">
-                    {s.title}
-                  </Link>
-                </li>
+                <li key={s.title}><Link href="/services" className="text-[0.95rem] text-foreground/75 transition-colors hover:text-accent">{s.title}</Link></li>
               ))}
             </ul>
           </nav>
-
           <div className="flex flex-col gap-6">
             <ColumnTitle>Contact</ColumnTitle>
             <ul className="flex flex-col gap-3.5">
@@ -110,20 +87,11 @@ export function Footer() {
             </ul>
           </div>
         </div>
-
         <div className="flex flex-col items-center justify-between gap-4 border-t border-primary/25 py-6 text-sm text-foreground/65 md:flex-row">
           <p>{`© ${new Date().getFullYear()} Shibjani Graphics. All rights reserved.`}</p>
           <ul className="flex gap-6">
-            <li>
-              <Link href="/privacy" className="hover:text-accent">
-                Privacy Policy
-              </Link>
-            </li>
-            <li>
-              <Link href="/terms" className="hover:text-accent">
-                {'Terms & Conditions'}
-              </Link>
-            </li>
+            <li><Link href="/privacy" className="hover:text-accent">Privacy Policy</Link></li>
+            <li><Link href="/terms" className="hover:text-accent">{'Terms & Conditions'}</Link></li>
           </ul>
         </div>
       </div>
