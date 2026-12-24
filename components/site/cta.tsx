@@ -1,3 +1,4 @@
+import { siteAsset } from '@/lib/site-path'
 import Image from 'next/image'
 import Link from 'next/link'
 import { Badge, PrimaryButton } from './shared'
@@ -9,7 +10,7 @@ export function Cta() {
     <section id="contact" className="bg-surface/40 py-20 md:py-24">
       <div className="mx-auto max-w-6xl px-4">
         <div className="relative isolate overflow-hidden rounded-xl border border-primary/40 px-6 py-16 text-center md:py-20">
-          <Image src="/images/finalcta-01.jpg" alt="" fill sizes="1140px" className="-z-20 object-cover opacity-40" />
+          <Image src={siteAsset('/images/finalcta-01.jpg')} alt="" fill sizes="1140px" className="-z-20 object-cover opacity-40" />
           <div className="absolute inset-0 -z-10 bg-background/70" aria-hidden="true" />
           <div className="mx-auto flex max-w-2xl flex-col items-center gap-5">
             <Badge>{"Let's build something"}</Badge>
